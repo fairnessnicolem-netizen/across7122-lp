@@ -1,0 +1,519 @@
+/* ==========================================================================
+   アクロス７１２２ LP スタイル
+   ========================================================================== */
+
+:root {
+  --color-ivory: #FBF8F2;
+  --color-beige: #F1E9DA;
+  --color-beige-soft: #F7F1E6;
+  --color-beige-line: #E3D7C0;
+  --color-green: #74896F;
+  --color-green-dark: #55684F;
+  --color-green-pale: #E7EDE3;
+  --color-text: #3B372F;
+  --color-text-soft: #6E6A5F;
+  --color-white: #FFFFFF;
+
+  --font-serif: "Noto Serif JP", serif;
+  --font-sans: "Noto Sans JP", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background-color: var(--color-ivory);
+  line-height: 1.9;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.container--narrow {
+  max-width: 760px;
+}
+
+.section {
+  padding: 72px 0;
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 1.7rem;
+  letter-spacing: 0.06em;
+  color: var(--color-green-dark);
+  text-align: center;
+  margin: 0 0 48px;
+  position: relative;
+  padding-bottom: 20px;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 48px;
+  height: 2px;
+  background-color: var(--color-green);
+}
+
+/* ---------- ヘッダー ---------- */
+
+.site-header {
+  background-color: var(--color-ivory);
+  border-bottom: 1px solid var(--color-beige-line);
+  padding: 18px 0;
+}
+
+.site-header__inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.site-header__name {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  letter-spacing: 0.14em;
+  color: var(--color-green-dark);
+}
+
+/* ---------- メインビジュアル ---------- */
+
+.hero {
+  position: relative;
+  min-height: 640px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.hero__media {
+  position: absolute;
+  inset: 0;
+}
+
+.hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 65%;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(40, 45, 34, 0.72) 0%,
+    rgba(40, 45, 34, 0.38) 42%,
+    rgba(40, 45, 34, 0.08) 75%
+  );
+}
+
+.hero__content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 48px 24px 56px;
+  max-width: 1080px;
+  margin: 0 auto;
+  color: var(--color-white);
+}
+
+.hero__property-name {
+  font-family: var(--font-serif);
+  letter-spacing: 0.22em;
+  font-size: 0.95rem;
+  margin: 0 0 18px;
+  opacity: 0.92;
+}
+
+.hero__copy {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(1.5rem, 4vw, 2.35rem);
+  line-height: 1.6;
+  margin: 0 0 22px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+}
+
+.hero__sub {
+  font-size: clamp(0.9rem, 2vw, 1.05rem);
+  line-height: 1.85;
+  margin: 0;
+  opacity: 0.95;
+}
+
+/* ---------- おすすめポイント ---------- */
+
+.points {
+  background-color: var(--color-beige-soft);
+}
+
+.points-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.point-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-beige-line);
+  border-radius: 6px;
+  padding: 26px 18px;
+  text-align: center;
+}
+
+.point-card__num {
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-size: 0.85rem;
+  color: var(--color-green);
+  letter-spacing: 0.1em;
+  margin-bottom: 10px;
+}
+
+.point-card__text {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--color-text);
+}
+
+/* ---------- 紹介文 ---------- */
+
+.intro__text {
+  font-size: 1.02rem;
+  line-height: 2.1;
+  text-align: center;
+  color: var(--color-text);
+  margin: 0;
+}
+
+/* ---------- ギャラリー ---------- */
+
+.gallery-group {
+  margin-bottom: 48px;
+}
+
+.gallery-group:last-child {
+  margin-bottom: 0;
+}
+
+.gallery-group__title {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  color: var(--color-green-dark);
+  border-left: 4px solid var(--color-green);
+  padding-left: 14px;
+  margin: 0 0 20px;
+}
+
+.gallery-grid {
+  columns: 3 240px;
+  column-gap: 14px;
+}
+
+.gallery-item {
+  margin: 0 0 14px;
+  break-inside: avoid;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid var(--color-beige-line);
+  background-color: var(--color-white);
+  line-height: 0;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: auto;
+}
+
+/* ---------- 間取り・賃料・基本情報 ---------- */
+
+.plan-info {
+  background-color: var(--color-beige-soft);
+}
+
+.plan-info__layout {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.plan-info__floorplan {
+  margin: 0;
+  border: 1px solid var(--color-beige-line);
+  border-radius: 6px;
+  overflow: hidden;
+  background-color: var(--color-white);
+}
+
+.plan-info__floorplan img {
+  width: 100%;
+  height: auto;
+}
+
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-beige-line);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.info-table tr:not(:last-child) th,
+.info-table tr:not(:last-child) td {
+  border-bottom: 1px solid var(--color-beige-line);
+}
+
+.info-table th,
+.info-table td {
+  text-align: left;
+  padding: 14px 18px;
+  font-size: 0.95rem;
+  font-weight: 400;
+  vertical-align: top;
+}
+
+.info-table th {
+  width: 34%;
+  background-color: var(--color-green-pale);
+  color: var(--color-green-dark);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* ---------- 設備一覧 ---------- */
+
+.equipment-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.equipment-list li {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-beige-line);
+  border-radius: 4px;
+  padding: 14px 16px;
+  font-size: 0.92rem;
+  color: var(--color-text);
+  position: relative;
+  padding-left: 30px;
+}
+
+.equipment-list li::before {
+  content: "";
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-green);
+}
+
+/* ---------- アクセス・地図 ---------- */
+
+.access {
+  background-color: var(--color-beige-soft);
+}
+
+.access__address {
+  text-align: center;
+  font-size: 1.05rem;
+  margin: 0 0 6px;
+  color: var(--color-text);
+}
+
+.access__transit {
+  text-align: center;
+  font-size: 0.92rem;
+  color: var(--color-text-soft);
+  margin: 0 0 28px;
+}
+
+.map-wrap {
+  position: relative;
+  width: 100%;
+  padding-top: 62%;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid var(--color-beige-line);
+  background-color: var(--color-white);
+}
+
+.map-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ---------- 注意事項 ---------- */
+
+.notes-list {
+  margin-bottom: 32px;
+}
+
+.notes-list li {
+  font-size: 0.92rem;
+  line-height: 1.9;
+  color: var(--color-text-soft);
+  padding-left: 18px;
+  position: relative;
+}
+
+.notes-list li::before {
+  content: "・";
+  position: absolute;
+  left: 0;
+}
+
+.notes__disclaimer {
+  text-align: center;
+  font-size: 0.92rem;
+  color: var(--color-text);
+  border-top: 1px solid var(--color-beige-line);
+  padding-top: 24px;
+  margin: 0;
+}
+
+/* ---------- フッター ---------- */
+
+.site-footer {
+  background-color: var(--color-green-dark);
+  color: var(--color-beige-soft);
+  text-align: center;
+  padding: 28px 24px;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* ==========================================================================
+   レスポンシブ（タブレット・スマートフォン）
+   ========================================================================== */
+
+@media (max-width: 900px) {
+  .points-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .plan-info__layout {
+    grid-template-columns: 1fr;
+  }
+
+  .equipment-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .section {
+    padding: 52px 0;
+  }
+
+  .container {
+    padding: 0 18px;
+  }
+
+  .section-title {
+    font-size: 1.35rem;
+    margin-bottom: 36px;
+  }
+
+  .hero {
+    min-height: 480px;
+  }
+
+  .hero__content {
+    padding: 36px 18px 40px;
+  }
+
+  .hero__copy {
+    line-height: 1.7;
+  }
+
+  .points-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .point-card {
+    padding: 20px 12px;
+  }
+
+  .point-card__text {
+    font-size: 0.88rem;
+  }
+
+  .gallery-grid {
+    columns: 2 140px;
+    column-gap: 10px;
+  }
+
+  .gallery-item {
+    margin-bottom: 10px;
+  }
+
+  .info-table th,
+  .info-table td {
+    padding: 12px 14px;
+    font-size: 0.88rem;
+  }
+
+  .info-table th {
+    width: 38%;
+  }
+
+  .equipment-list {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .equipment-list li {
+    font-size: 0.85rem;
+    padding: 12px 14px 12px 26px;
+  }
+
+  .map-wrap {
+    padding-top: 90%;
+  }
+}
